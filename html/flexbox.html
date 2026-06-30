@@ -1,0 +1,232 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    *{
+        margin: 6px;
+    }
+
+    body{
+       display: flex;
+        justify-content: center;
+        width:100vw;
+        height: 100vh;
+        align-items: center;
+        background-color:lightgray;
+    }
+
+    .container1{
+        display: flex;
+        justify-content: space-around;
+        flex-direction: column;
+    }
+    h1{
+        background-color: rgb(48, 7, 86);
+        color: antiquewhite;
+        text-align: center;
+        justify-content: center;
+        display: flex;
+        height: 100px;
+        align-items: center;
+    }
+
+    .ab{
+        background-color: aqua;
+        height: 100px;
+    }
+</style>
+
+
+</head>
+<body>
+    
+<div class="new">
+    <h1>Sample Flexbox Example</h1>
+<div class="container1">
+<div class="ab"><br>
+    <h2>First Article</h2>
+    <p>Content...</p>
+</div>
+
+<div class="ab"><br>
+    <h2>Second Article</h2>
+    <p>Content...</p>
+</div>
+
+<div class="ab"><br>
+    <h2>Third Article</h2>
+    <p>Content...</p>
+</div>
+</div>
+
+</div>
+
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(19, 19, 33);
+        }
+        table{
+            background-color: rgb(19, 19, 33);
+            color: antiquewhite;
+            width: 100vw;
+            text-align: center;
+            
+        }
+        th{
+            height: 100px;
+            border: none;
+        }
+        td{
+            border-left:none;
+            border-right:none;
+        }
+    </style>
+</head>
+<body>
+    
+
+<div class="container">
+    
+<table border="5">
+    <tr>
+        <th>ORDER</th>
+        <th>CUSTOMER</th>
+        <th>STATUS</th>
+        <th>PRIORITY</th>
+        <th>AMOUNT</th>
+        <th>DATE</th>
+        <Th>ASSIGNED</Th>
+    </tr>
+
+<tr>
+    <td>ORD-1024</td>
+    <td>Aarav Sharma <p>Delhi</p></td>
+    <td ><button>in_progess</button></td>
+    <td>High</td>
+    <td>₹12,499</td>
+    <td>10 Jan 2024</td>
+    <td>Rahul Verma</td>
+</tr>
+
+<tr>
+    <td>ORD-1025</td>
+    <td>Neha Gupta<p>Mumbai</p></td>
+    <td><button>Completed</button></td>
+    <td>Medium</td>
+    <td>₹4,999</td>
+    <td>09 Jan 2024</td>
+    <td>Amit Singh</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1026</td>
+    <td>Rohan Mehta<p>Bangalore</p></td>
+    <td ><button>pending</button></td>
+    <td>Low</td>
+    <td>₹8,999</td>
+    <td>08 Jan 2024</td>
+    <td>--</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1027</td>
+    <td>Priya Singh<p>Pune</p></td>
+    <td ><button>cancelled</button></td>
+    <td>Low</td>
+    <td>₹2,999</td>
+    <td>07 Jan 2024</td>
+    <td>Suresh Yadav</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1028</td>
+    <td>Karan Malhotra<p>Hyderabad</p></td>
+    <td ><button>in_progress</button></td>
+    <td>Medium</td>
+    <td>₹15,999</td>
+    <td>11 Jan 2024</td>
+    <td>Rahul Verma</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1029</td>
+    <td>Simran Kaur<p>Chandigarh</p></td>
+    <td ><button>Completed</button></td>
+    <td>High</td>
+    <td>₹21,999</td>
+    <td>06 Jan 2024</td>
+    <td>Amit Singh</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1030</td>
+    <td>Aditya Joshi<p>Jaipur</p></td>
+    <td ><button>pending</button></td>
+    <td>High</td>
+    <td>₹7,999</td>
+    <td>12 Jan 2024</td>
+    <td>--</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1031</td>
+    <td>Sneha Iyer<p>Chennai</p></td>
+    <td ><button>in_progress</button></td>
+    <td>Low</td>
+    <td>₹3,999</td>
+    <td>13 Jan 2024</td>
+    <td>Suresh Yadav</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1022</td>
+    <td>Vikram Desai<p>Ahmedabad</p></td>
+    <td ><button>Completed</button></td>
+    <td>Medium</td>
+    <td>₹12,999</td>
+    <td>05 Jan 2024</td>
+    <td>Amit Singh</td>
+</tr>
+
+
+<tr>
+    <td>ORD-1033</td>
+    <td>Pooja Nair<p>Kochi</p></td>
+    <td ><button>cancelled</button></td>
+    <td>Medium</td>
+    <td>₹5,599</td>
+    <td>04 Jan 2024</td>
+    <td>Rahul Verma</td>
+</tr>
+
+
+</table>
+</div>
+
+
+
+</body>
+</html>

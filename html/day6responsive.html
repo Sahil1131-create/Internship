@@ -1,0 +1,149 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+
+<style>
+body{
+    background-color: aqua;
+}
+@media (min-width: 319px) and (max-width: 480px) {
+    body{
+        background-color: brown;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 1200px) {
+   body{
+    background-color: cadetblue;
+   }
+}
+@media (min-width: 1201px) and (max-width: 1600px){
+    body{
+        background-color: burlywood;
+    }
+}
+@media (min-width: 1600px) and (max-width: 2000px){
+    body{
+        background-color:blue;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>card</title>
+
+    <style>
+       @media (min-width: 200px) and (max-width: 480px) {
+        body{
+            flex-direction: column;
+            align-items: center;
+            background-color: brown;
+        }
+        .card1,.card2,.card3{
+            width: 95%;
+            padding: 5px;
+        }
+       }
+      .card1{
+        width: 300px;
+        height: 500px;
+        margin: 45px;
+        padding: 20px;
+        background-color: aqua;
+        box-shadow: 30px black;
+        display: inline-block;
+        border: 10px solid black;
+      }
+
+      .card2{
+        width: 300px;
+        height: 500px;
+        padding: 20px;
+         margin: 60px;
+        background-color: aqua;
+        box-shadow: 30px black;
+        display: inline-block;
+         border: 10px solid black;
+      }
+
+      .card3{
+        width: 300px;
+        height: 500px;
+        padding: 20px;
+         margin: 70px;
+        background-color: aqua;
+        box-shadow: 30px black;
+        display: inline-block;
+         border: 10px solid black;
+      }
+      h1{
+        text-align: center;
+        background-color:burlywood;
+      }
+    </style>
+
+
+</head>
+<body>
+
+<div class="card1">
+    <h1>Sahil</h1>
+    <img src="data:image/jpeg;base64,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" alt="My Photo" height="150px">
+
+    <h2>Discription</h2>
+    <p>My name is Sahil.I am currently pursuing Btech CSE from Geeta University.</p>
+</div>
+
+<div class="card2">
+    <h1>Sahil</h1>
+    <img src="data:image/jpeg;base64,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" alt="My Photo" height="150px">
+
+    <h2>Discription</h2>
+    <p>My name is Sahil.I am currently pursuing Btech CSE from Geeta University.</p>
+</div>
+
+<div class="card3">
+    <h1>Sahil</h1>
+    <img src="data:image/jpeg;base64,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" alt="My Photo" height="150px">
+
+    <h2>Discription</h2>
+    <p>My name is Sahil.I am currently pursuing Btech CSE from Geeta University.</p>
+
+</div>
+
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+

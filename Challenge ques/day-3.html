@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination Portal</title>
+    <style>
+        .header {
+            background-color: rgb(30, 30, 133);
+            color: white;
+            text-align: center;
+            font-size: large;
+            font-style: normal;
+            border-radius: 10px;
+            padding: 5px;
+
+        }
+        h2{
+            border-bottom: 2px solid black;
+        }
+        section {
+            margin-top: 20px;
+        }
+
+        .instruction {
+            font-size: large;
+        }
+
+        .Eligibility {
+            font-size: large;
+        }
+
+        .Schedule {
+            height: 300px;
+            font-size: large;
+          }
+
+        .Form {
+        
+            height: 700px;
+            font-size: large;
+         }
+
+        input,
+        select {
+
+            width: 30%;
+            height: 30px;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px;
+            color: white;
+            background-color: navy;
+            border-radius: 10px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>Online Examination Portal</h1>
+            <h3>Examination Registration System</h3>
+        </div>
+    </header>
+    <section>
+        <div class="instruction">
+            <h2>Instructions</h2>
+            <ol>
+                <li>Fill all details correctly</li>
+                <li>Upload a recent photograph</li>
+                <li>Check your subject before submitting</li>
+                <li>Carry your admit card during examination</li>
+            </ol>
+        </div>
+
+    </section>
+    <section>
+        <div class="Eligibility ">
+            <h2>Eligibility Criteria</h2>
+            <ul>
+                <li>Student must br enrolled in the university.</li>
+                <li>Minimum required attendence should br completed.</li>
+                <li>All semester fees must be cleared</li>
+                <li>Carry your admit card during examination</li>
+            </ul>
+        </div>
+
+    </section>
+    <section>
+        <div class="Schedule ">
+            <h2>Examination Schedule</h2>
+            <table border="2" cellpadding="10px" cellspacing="0">
+                <tr style="background-color: rgb(19, 19, 238); color: white;">
+                    <th>Subject </th>
+                    <th> Detail</th>
+                    <th>Time</th>
+                </tr>
+                <tr style="background-color: rgb(55, 188, 232); ">
+                    <td>Web Development</td>
+                    <td>20 June 2026</td>
+                    <td>10:00 AM</td>
+                </tr>
+                <tr  style="background-color: rgb(49, 184, 230); ">
+                    <td>Database</td>
+                    <td>22 June 2026</td>
+                    <td>10:00 AM</td>
+                </tr>
+                <tr style="background-color: rgb(49, 184, 230); ">
+                    <td>C++</td>
+                    <td>24 June 2026</td>
+                    <td>10:00 AM</td>
+                </tr>
+            </table>
+        </div>
+
+    </section>
+    <section>
+        <div class="Form">
+            <h2>Registration Form</h2>
+            <form>
+
+                <label for=""> Name :</label><br><br>
+                <input type="text" placeholder="Enter your  Name" >
+                <br><br>
+
+                <label for="">Roll Number :</label><br><br>
+                <input type="text" placeholder="Enter Roll Number" required><br><br>
+
+                <label for="">Branch :</label><br><br>
+                <select>
+                    <option>Select Branch</option>
+                    <option value="">cse</option>
+                    <option>civil</option>
+                    <option value="">ECE</option>
+
+                </select>
+
+                <br><br>
+                <label for="">Semester :</label><br><br>
+                <select>
+                    <option>Select Semester</option>
+                    <option value="">1st</option>
+                    <option>2nd</option>
+                    <option value="">3rd</option>
+
+                </select><br><br>
+
+
+
+                <label for="">Subject selection </label><br><br>
+                <select>
+                    <option>Select Subject</option>
+                    <option value="">Full Stack</option>
+                    <option>DSA With C++</option>
+                    <option value="">Python</option>
+
+                </select>
+                <br><br>
+                <label for="">upload Photo</label><br><br>
+                <input type="file">
+                <br><br>
+                <button>Register</button>
+        </div>
+    </section>
+
+
+
+</body>
+
+
+</html>

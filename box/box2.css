@@ -1,0 +1,22 @@
+.box1{
+background-color: aqua;
+height: 200px;
+width: 200px;
+border: 10px solid black;
+padding: 20px;
+}
+.box2{
+    background-color: yellow;
+  height: 200px;
+  width: 200px;
+  border: 2px solid black;
+  border-width: 20px 10px;
+  margin-left: 260px;
+}
+.box3{
+    background-color: brown;
+height: 200px;
+width: 200px;
+border: 10px solid black;
+margin-left: 40px;
+}
