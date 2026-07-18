@@ -1,0 +1,50 @@
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+  background-color: rgb(191, 215, 235);
+  border-radius: 10%;
+
+}
+
+body {
+  background-color:#2d3a4d;
+}
+
+h1 {
+  margin: 30px;
+  font-family: 'Lobster', cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 8rem;
+  color: #4ECCA3;
+}
+
+p {
+  font-size: 3rem;
+  color: #2766cc;
+  font-family: 'Indie Flower', cursive;
+}
+
+img {
+  width: 80%;
+}
+
+footer {
+  margin-top: 5%;
+  color: #EEEEEE;
+  text-align: center;
+  font-family: 'Indie Flower', cursive;
+}
+
+button{
+  background-color:cornflowerblue;
+  margin: 80px;
+  padding: 20px;
+  margin-left: 600px;
+  font-size: 30px;
+}
